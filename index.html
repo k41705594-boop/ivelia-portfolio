@@ -3,490 +3,494 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="Ivelia — a portfolio in three chapters: Novosibirsk, Yekaterinburg, Moscow. Horses, books, a blog and the people around me." />
+  <title>Westbound — Ivelia</title>
+  <meta name="description" content="Westbound: three cities, one line. Ivelia's portfolio — equestrian sport in Novosibirsk, the horses of Yekaterinburg, books, a blog and research in Moscow." />
   <meta name="theme-color" content="#f4ecf2" />
-  <title>Ivelia — three cities</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Westbound — Ivelia" />
+  <meta property="og:description" content="Three cities, one line: Novosibirsk, Yekaterinburg, Moscow — horses, books, a blog and what comes next." />
+  <meta property="og:url" content="https://k41705594-boop.github.io/ivelia-portfolio/" />
+  <meta property="og:image" content="https://k41705594-boop.github.io/ivelia-portfolio/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Instrument+Serif:ital@0;1&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-city="home">
-  <div class="sky" aria-hidden="true"><div class="sky-blobs"></div></div>
+  <!-- Hand-drawn icons (one stroke style for everything) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-bus" viewBox="0 0 48 48"><path d="M9 13.5c.2-2.8 2-4.6 4.8-4.4l21 .3c2.7 0 4.4 1.8 4.3 4.6l-.4 18.6c0 1.8-1.1 2.9-2.9 2.8L11.6 35c-1.7 0-2.8-1-2.8-2.8z"/><path d="M11.8 15.3l24.6.4-.2 7.5-24.5-.2zM24 15.6l-.1 7.4M12 28.6h4M32 28.8h4"/><circle cx="15.5" cy="37.4" r="2.6"/><circle cx="32.6" cy="37.6" r="2.6"/></symbol>
+    <symbol id="i-lake" viewBox="0 0 48 48"><path d="M5 28.5c3.6-2.6 7.4-2.8 11 0 3.7 2.7 7.4 2.6 11-.1 3.6-2.6 7.3-2.6 11.2.2"/><path d="M9 35.6c3.3-2.2 6.7-2.3 10 0 3.4 2.2 6.6 2.1 10-.1 3.3-2.1 6.6-2 10 .2"/><path d="M34.5 23.5c-.4-5.4.6-9.8 3.3-13.6M39.6 23.8c.2-4.1-.7-7.4-3-10.2M37.7 9.4c1.4-.4 2.4.3 2.6 1.6"/></symbol>
+    <symbol id="i-horse" viewBox="0 0 48 48"><path d="M29.8 7.8c-.6 2-1 3.6-.9 5.2-6.4 1.3-11.4 5.3-14.6 11.4l-5 8.2c-1.2 2.1-.2 4 2 4.1l3.8-.5c1.8-.2 2.9-1.1 3.8-2.4l2.6-3.9c3.2 1.1 5.2 3.6 5.8 7.6l.8 6.6"/><path d="M28.9 13c4.3 1 7.2 4.5 8.6 10.1 1.3 5.4 1.6 11.4 1.3 17.3"/><path d="M29.6 8.1l3 4.4M24.8 13.9c2.4 3.4 6 5.5 9.5 6.5"/><circle cx="21.6" cy="21.6" r="1.1"/></symbol>
+    <symbol id="i-book" viewBox="0 0 48 48"><path d="M6 12.6c6.2-2.3 12.2-1.6 18 2.7 5.9-4.3 11.9-5 18.1-2.6l-.3 23.8c-6-2.1-12-1.4-17.8 2.7-5.9-4.1-11.9-4.8-18-2.6z"/><path d="M24 15.4l-.1 23.6M10.5 18c3.6-.9 6.8-.4 9.6 1.3M10.6 23.4c3.5-.8 6.6-.3 9.5 1.2M28 19.2c2.9-1.6 6.1-2 9.4-1.2"/></symbol>
+    <symbol id="i-shoe" viewBox="0 0 48 48"><path d="M14.5 9.5c-4.6 6.3-6 14.2-3.2 20.7 2.4 5.6 7.4 8.7 12.8 8.7 5.6 0 10.6-3.2 12.9-8.9 2.6-6.6 1.2-14.4-3.6-20.4"/><path d="M19.6 10.6c-3.3 5-4 10.8-2 15.6 1.6 3.8 4.3 5.8 6.6 5.8 2.4 0 5.2-2 6.8-6.1 1.9-4.9.9-10.6-2.6-15.3"/><path d="M13 16.3l2.4.5M11.8 23.3l2.5.1M35 16.4l-2.4.6M36 23.4l-2.5.2"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 48 48"><path d="M15.5 6.4l17.2.3-.2 34.6-8.7-6.6-8.6 6.4z"/><path d="M19.4 12.4h9.4"/></symbol>
+    <symbol id="i-sign" viewBox="0 0 48 48"><path d="M23.6 44.2l.4-38M24 9.6l15.4.3 4.6 5-4.7 5.2-15.2-.2M24 24.6l-14.8.1-4.5 4.8 4.6 5.1 14.7-.1"/></symbol>
+    <symbol id="i-train" viewBox="0 0 48 48"><path d="M9.6 30.4l.3-12.6 15.4-.2.1-5.6 9.8.1-.1 5.4 3.7.1-.1 12.7z"/><path d="M14 22.2h6.4M28.4 12h4.6M7.6 33.6l33-.3"/><circle cx="15.2" cy="34.6" r="3"/><circle cx="31.8" cy="34.6" r="3"/></symbol>
+  </svg>
 
-  <a class="skip" href="#route">Skip to the three chapters</a>
+  <a class="skip" href="#nsk">Skip to Chapter I</a>
 
-  <!-- ============ HEADER ============ -->
-  <header class="top" id="top-bar">
-    <a class="mark" href="#cover" aria-label="Ivelia — back to the start">Ivelia<i>.</i></a>
+  <header class="top" id="topBar">
+    <a class="mark" href="#top" aria-label="Westbound — back to the start">West<i>bound</i></a>
     <nav class="top-nav" aria-label="Chapters">
-      <a href="#nsk" data-go="nsk"><span>I</span>Novosibirsk</a>
-      <a href="#ekb" data-go="ekb"><span>II</span>Yekaterinburg</a>
-      <a href="#msk" data-go="msk"><span>III</span>Moscow</a>
+      <a href="#nsk" data-go="nsk"><b>I</b> Novosibirsk</a>
+      <a href="#ekb" data-go="ekb"><b>II</b> Yekaterinburg</a>
+      <a href="#msk" data-go="msk"><b>III</b> Moscow</a>
     </nav>
     <a class="top-contact" href="#contacts">Contacts</a>
   </header>
 
-  <!-- Rail: desktop = vertical on the left, phone = bottom bar -->
-  <nav class="rail" aria-label="Route through the three cities">
-    <div class="rail-track"><div class="rail-fill" id="railFill"></div></div>
-    <a class="rail-stop" href="#nsk" data-go="nsk"><b>I</b><span>Novosibirsk</span></a>
-    <a class="rail-stop" href="#ekb" data-go="ekb"><b>II</b><span>Yekaterinburg</span></a>
-    <a class="rail-stop" href="#msk" data-go="msk"><b>III</b><span>Moscow</span></a>
+  <!-- phone: the route stays at the bottom of the screen -->
+  <nav class="rail" aria-label="Chapters">
+    <span class="rail-line"><span class="rail-fill" id="railFill"></span></span>
+    <a href="#nsk" data-go="nsk"><b>I</b><span>Novosibirsk</span></a>
+    <a href="#ekb" data-go="ekb"><b>II</b><span>Yekaterinburg</span></a>
+    <a href="#msk" data-go="msk"><b>III</b><span>Moscow</span></a>
   </nav>
 
-  <main>
-    <!-- ============ COVER ============ -->
-    <section class="cover" id="cover">
-      <div class="cover-text">
-        <p class="eyebrow">A portfolio in three chapters</p>
-        <h1 class="cover-name">Ive<span>lia</span></h1>
-        <p class="cover-lede">I grew up moving west — from Novosibirsk to Yekaterinburg to Moscow. Each city gave me something to hold on to: first horses, then the horse I loved most, then books and a blog of my own.</p>
-        <p class="hand cover-hand">start anywhere — every city is its own chapter</p>
+  <main id="main">
+    <!-- The line that runs through the whole page (drawn by script.js) -->
+    <div class="line-wrap" aria-hidden="true">
+      <svg class="line" id="line">
+        <path class="l-ties" />
+        <path class="l-rail" />
+        <path class="l-draw" />
+        <g class="l-train"><circle r="17" /><use href="#i-train" x="-12" y="-13" width="24" height="24" /></g>
+      </svg>
+    </div>
+
+    <!-- ============ FIRST SCREEN ============ -->
+    <section class="hero" id="top">
+      <div class="hero-title">
+        <p class="eyebrow">Ivelia · portfolio</p>
+        <h1>Westbound</h1>
+        <svg class="scribble" viewBox="0 0 300 18" aria-hidden="true"><path d="M3 11c40-6 80-8 121-5 33 2 61 6 98 3 26-2 50-6 75-4" /></svg>
+        <p class="hero-sub">three cities, one line</p>
+        <p class="hero-note">Novosibirsk, Yekaterinburg, Moscow — three chapters of my life, in the order I lived them. Tap a stop to open a chapter.</p>
       </div>
 
-      <div class="cover-collage">
-        <figure class="ph print zoom c-me" style="--r:-3deg" data-tape="1">
-          <img src="assets/img/hero-me.jpg" alt="Ivelia, a portrait" width="1066" height="1600" />
-          <figcaption>me, these days</figcaption>
-        </figure>
-        <figure class="ph print zoom c-horse" style="--r:4deg">
-          <img src="assets/img/nsk-05.jpg" alt="Selfie with a horse on competition day in Novosibirsk" width="1199" height="1600" />
-          <figcaption>competition day</figcaption>
-        </figure>
-        <figure class="ph print zoom c-book" style="--r:-6deg">
-          <img src="assets/img/msk-12.jpg" alt="The book Decembrists, which I reviewed" width="1200" height="1600" />
-          <figcaption>reviewed it</figcaption>
-        </figure>
-        <div class="ticket" aria-hidden="true">
-          <span class="ticket-row"><b>NSK</b><i>→</i><b>EKB</b><i>→</i><b>MSK</b></span>
-          <span class="ticket-sub">westbound · 3&nbsp;343&nbsp;km</span>
-        </div>
+      <nav class="map" aria-label="The route: three cities">
+        <svg class="map-road map-road--v" viewBox="0 0 300 400" aria-hidden="true">
+          <path class="m-ties" d="M206 0c-2 14 1 26-1 40-4 40-28 52-62 66-32 14-53 42-53 86 0 42 26 63 56 76 34 14 58 34 56 72-1 28-22 44-58 58-14 6-31 1-46-2" />
+          <path class="m-rail" pathLength="1" d="M206 0c-2 14 1 26-1 40-4 40-28 52-62 66-32 14-53 42-53 86 0 42 26 63 56 76 34 14 58 34 56 72-1 28-22 44-58 58-14 6-31 1-46-2" />
+        </svg>
+        <svg class="map-road map-road--h" viewBox="0 0 640 420" aria-hidden="true">
+          <path class="m-ties" d="M640 52c-30 4-62 12-96 18-60 12-80 48-104 88-26 42-58 60-108 66-54 6-84 24-108 58-26 38-62 54-112 52-44-2-80 16-112 46" />
+          <path class="m-rail" pathLength="1" d="M640 52c-30 4-62 12-96 18-60 12-80 48-104 88-26 42-58 60-108 66-54 6-84 24-108 58-26 38-62 54-112 52-44-2-80 16-112 46" />
+        </svg>
+
+        <a class="stamp stamp--nsk" href="#nsk" data-go="nsk" style="--r:-4deg">
+          <svg class="ico"><use href="#i-lake" /></svg>
+          <span class="stamp-n">I</span>
+          <span class="stamp-city">Novosibirsk</span>
+          <span class="stamp-km">km 3&nbsp;343 · the start</span>
+        </a>
+        <a class="stamp stamp--ekb" href="#ekb" data-go="ekb" style="--r:3deg">
+          <svg class="ico"><use href="#i-horse" /></svg>
+          <span class="stamp-n">II</span>
+          <span class="stamp-city">Yekaterinburg</span>
+          <span class="stamp-km">km 1&nbsp;814 · the horses</span>
+        </a>
+        <a class="stamp stamp--msk" href="#msk" data-go="msk" style="--r:-2deg">
+          <svg class="ico"><use href="#i-book" /></svg>
+          <span class="stamp-n">III</span>
+          <span class="stamp-city">Moscow</span>
+          <span class="stamp-km">km 0 · the words</span>
+        </a>
+        <a class="map-next" href="#next">next stop: university <span aria-hidden="true">→</span></a>
+      </nav>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <figure class="ph print zoom about-photo" style="--r:-3deg" data-tape>
+        <img src="assets/img/hero-me.webp" alt="Portrait of Ivelia" width="1066" height="1600" loading="lazy" decoding="async" />
+        <figcaption>Moscow · me</figcaption>
+      </figure>
+      <div class="about-text">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">Hi, I'm Ivelia.</h2>
+        <p>I grew up moving west across Russia — from Novosibirsk to Yekaterinburg to Moscow. Each city left me with something of its own: equestrian sport, the horses I loved, and then books and writing.</p>
+        <p>I hold Rank I in equestrian sport, I write a book blog on Telegram, and I have started researching how book communities work.</p>
+        <ul class="stubs">
+          <li><svg class="ico"><use href="#i-shoe" /></svg><span><b>Rank I</b> equestrian sport</span></li>
+          <li><svg class="ico"><use href="#i-book" /></svg><span><b>Book blog</b> on Telegram</span></li>
+          <li><svg class="ico"><use href="#i-mark" /></svg><span><b>Research</b> book communities</span></li>
+        </ul>
       </div>
     </section>
 
-    <!-- ============ ROUTE / TABLE OF CONTENTS ============ -->
-    <section class="route" id="route" aria-labelledby="route-title">
-      <div class="route-head">
-        <p class="eyebrow">How this site is built</p>
-        <h2 id="route-title">Three cities. Three chapters of my life.</h2>
-        <p>Along the Trans-Siberian line the cities are marked by kilometre posts counted from Moscow. My route ran against them: <b>3&nbsp;343</b>, then <b>1&nbsp;814</b>, then <b>0</b>.</p>
-      </div>
+    <!-- ===================== STOP I ===================== -->
+    <div class="junction" data-for="nsk">
+      <a class="stamp stamp--big" href="#nsk" data-go="nsk" style="--r:-3deg">
+        <svg class="ico"><use href="#i-bus" /></svg>
+        <span class="stamp-n">I</span><span class="stamp-city">Novosibirsk</span><span class="stamp-km">km 3&nbsp;343</span>
+      </a>
+    </div>
 
-      <ol class="stations">
-        <li class="station" data-city="nsk">
-          <a href="#nsk">
-            <span class="station-km">km&nbsp;3&nbsp;343</span>
-            <span class="station-pic"><img src="assets/img/nsk-01.jpg" alt="" width="1600" height="1200" loading="lazy" /></span>
-            <span class="station-num">I</span>
-            <span class="station-name">Novosibirsk</span>
-            <span class="station-what">The beginning in equestrian sport: first competition, first adult start, first-class rank.</span>
-            <span class="station-go">Open chapter</span>
-          </a>
-        </li>
-        <li class="station" data-city="ekb">
-          <a href="#ekb">
-            <span class="station-km">km&nbsp;1&nbsp;814</span>
-            <span class="station-pic"><img src="assets/img/ekb-08.jpg" alt="" width="600" height="800" loading="lazy" /></span>
-            <span class="station-num">II</span>
-            <span class="station-name">Yekaterinburg</span>
-            <span class="station-what">The horses — each with their own story. A school that took me in, and the city I walked.</span>
-            <span class="station-go">Open chapter</span>
-          </a>
-        </li>
-        <li class="station" data-city="msk">
-          <a href="#msk">
-            <span class="station-km">km 0</span>
-            <span class="station-pic"><img src="assets/img/msk-14.jpg" alt="" width="1600" height="1200" loading="lazy" /></span>
-            <span class="station-num">III</span>
-            <span class="station-name">Moscow</span>
-            <span class="station-what">My blog, every book I own, and the reviews I have written.</span>
-            <span class="station-go">Open chapter</span>
-          </a>
-        </li>
-      </ol>
-    </section>
-
-    <!-- =====================================================
-         CHAPTER I — NOVOSIBIRSK
-         ===================================================== -->
     <section class="chapter" id="nsk" data-city="nsk" aria-labelledby="nsk-title">
       <header class="ch-head">
-        <p class="ch-meta"><span>Chapter I</span><span>km&nbsp;3&nbsp;343</span><span>where it began</span></p>
-        <h2 class="ch-title" id="nsk-title">Novo&shy;sibirsk</h2>
-        <p class="ch-intro">This is where I first rode. A new school, reins in my hands, and a horse who did not make anything easy. Everything that came later started here.</p>
+        <p class="ch-meta">Chapter I · km 3&nbsp;343 · where it began</p>
+        <h2 class="ch-title" id="nsk-title">Novosibirsk</h2>
+        <p class="ch-intro">This is where I started riding — at the same time as I started at a new school. My first horse with a real character, my first competition, and the first rank.</p>
         <nav class="ch-chips" aria-label="In this chapter">
-          <a href="#nsk-start">Three firsts</a>
-          <a href="#nsk-kometa">Kometa</a>
-          <a href="#nsk-stable">The stable</a>
-          <a href="#nsk-lake">The lake</a>
-          <a href="#nsk-friends">Friends</a>
+          <a href="#nsk-sport">First starts &amp; rank</a><a href="#nsk-kometa">Kometa</a><a href="#nsk-stable">The stable</a><a href="#nsk-lake">The lake</a><a href="#nsk-friends">Friends</a>
         </nav>
       </header>
 
-      <!-- Three firsts -->
-      <div class="block" id="nsk-start">
-        <h3 class="block-title"><span>1.1</span>Three firsts</h3>
-        <ol class="firsts">
-          <li class="first">
-            <figure class="ph zoom"><img src="assets/img/nsk-05.jpg" alt="Me with Kometa on the day of my first competition" width="1199" height="1600" loading="lazy" /><figcaption>my first competition</figcaption></figure>
-            <p class="first-step">First competition</p>
-            <h4>I won it — with Kometa</h4>
-            <p>My first start and my first medal. I remember thinking: this is mine now, and I'm not giving it back.</p>
-            <p class="todo">Add: year, name of the tournament, one detail from that day.</p>
-          </li>
-          <li class="first">
-            <figure class="ph zoom"><img src="assets/img/nsk-08.jpg" alt="Me in competition clothes at sunset after a start" width="739" height="1600" loading="lazy" style="object-position:50% 55%" /><figcaption>after the start, at sunset</figcaption></figure>
-            <p class="first-step">First adult start</p>
-            <h4>Riding among the grown-ups</h4>
-            <p>The first time I went into the arena in the adult class — same horse-smell, same nerves, different stakes.</p>
-            <p class="todo">Add: when it was, which horse, how it went.</p>
-          </li>
-          <li class="first">
-            <figure class="ph zoom"><img src="assets/img/nsk-07.jpg" alt="A horse in boots ready for training" width="1200" height="1600" loading="lazy" /><figcaption>boots on, ready</figcaption></figure>
-            <p class="first-step">First-class rank</p>
-            <h4>1st sports category</h4>
-            <p>The rank you earn with results, not wishes. It was the moment a hobby officially became a sport.</p>
-            <p class="todo">Add: year and the start where the rank was confirmed.</p>
-          </li>
-        </ol>
+      <div class="block" id="nsk-sport">
+        <h3 class="block-title"><span>1.1</span>First starts &amp; rank</h3>
+
+        <div class="sport">
+          <article class="start">
+            <figure class="ph print zoom" style="--r:-2deg">
+              <img src="assets/img/nsk-05.webp" alt="Ivelia with her horse on the day of her first competition" width="1199" height="1600" loading="lazy" decoding="async" />
+              <figcaption>Novosibirsk · my first competition</figcaption>
+            </figure>
+            <div class="start-text">
+              <p class="start-step">01 — First competition</p>
+              <h4>I won my first start</h4>
+              <dl class="ticket-facts">
+                <div><dt>Horse</dt><dd>Kometa</dd></div>
+                <div><dt>Result</dt><dd>Win — my first medal</dd></div>
+                <!-- FILL from Ivelia: <div><dt>Year</dt><dd>…</dd></div> <div><dt>Tournament</dt><dd>…</dd></div> <div><dt>City</dt><dd>…</dd></div> <div><dt>Class</dt><dd>…</dd></div> -->
+              </dl>
+            </div>
+          </article>
+
+          <!-- FILL from Ivelia, then remove "hidden":
+               when, horse, class, how it went -->
+          <article class="start" id="adult-start" hidden>
+            <div class="start-text">
+              <p class="start-step">02 — First adult start</p>
+              <h4></h4>
+              <dl class="ticket-facts"></dl>
+            </div>
+          </article>
+
+          <article class="rank" id="rank">
+            <div class="rank-seal" aria-hidden="true"><span>I</span><small>rank</small></div>
+            <div class="rank-text">
+              <p class="start-step">Rank I (first sports category)</p>
+              <h4>Rank I in equestrian sport</h4>
+              <p class="rank-explain">In the Russian sports system, a sports rank is an official qualification that can only be earned with results at sanctioned competitions. Rank I is the highest of the three adult ranks; above it come the titles of Candidate Master of Sport and Master of Sport.</p>
+              <!-- FILL from Ivelia:
+                   <dl class="ticket-facts"><div><dt>Awarded</dt><dd>YEAR</dd></div><div><dt>Confirmed at</dt><dd>COMPETITION</dd></div></dl>
+                   <figure class="ph print zoom rank-doc">…scan with personal data covered…</figure>
+                   <p class="rank-quote">“…one sentence in Ivelia's words…”</p> -->
+            </div>
+          </article>
+        </div>
       </div>
 
-      <!-- Kometa -->
       <article class="horse" id="nsk-kometa">
         <div class="horse-media">
-          <figure class="ph print zoom horse-main" style="--r:-2deg" data-tape="1"><img src="assets/img/nsk-01.jpg" alt="Kometa, my first horse" width="1600" height="1200" loading="lazy" /><figcaption>Kometa</figcaption></figure>
-          <figure class="ph print zoom horse-side" style="--r:3deg"><img src="assets/img/nsk-11.jpg" alt="Kometa with a friend at the stable" width="600" height="800" loading="lazy" /><figcaption>Kometa &amp; a friend</figcaption></figure>
+          <figure class="ph print zoom horse-main" style="--r:-2deg"><img src="assets/img/nsk-01.webp" alt="Kometa, a bay horse in a bridle" width="1600" height="1200" loading="lazy" decoding="async" /><figcaption>Novosibirsk · Kometa</figcaption></figure>
+          <figure class="ph print zoom horse-side" style="--r:3deg"><img src="assets/img/nsk-11.webp" alt="Kometa with a friend at the stable" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Novosibirsk · Kometa and a friend</figcaption></figure>
         </div>
         <div class="horse-text">
-          <p class="horse-tag">Horse no. 1 · Novosibirsk</p>
+          <p class="horse-tag"><svg class="ico"><use href="#i-shoe" /></svg> Horse no. 1 · Novosibirsk</p>
           <h3 class="horse-name">Kometa</h3>
-          <p class="horse-lead">My first horse with a real character — the one who brought me into the light.</p>
+          <p class="horse-lead">My first horse with a real character — the one who brought me into the sport.</p>
           <dl class="horse-facts">
             <div><dt>Character</dt><dd>A mind of her own. She tried to throw me off more than once.</dd></div>
             <div><dt>Together</dt><dd>My first competition, my first win, my first medal.</dd></div>
-            <div><dt>She taught me</dt><dd>To adapt — to ride the horse in front of me, not the one I imagined.</dd></div>
+            <div><dt>She taught me</dt><dd>To adapt — to work with the horse in front of me, not the one I imagined.</dd></div>
           </dl>
-          <details class="story">
-            <summary>Read her whole story</summary>
-            <p>Kometa was never the comfortable choice. She tested every new rider, and she tested me for a long time. Somewhere between the falls and the good days I stopped trying to make her into another horse and started listening to the one I had.</p>
-            <p class="todo">Add your own words: the first day you met her, a habit she had, the moment you understood each other.</p>
-          </details>
+          <button class="story-btn" type="button" data-story="story-kometa" hidden>Read her whole story</button>
         </div>
       </article>
+      <!-- FILL from Ivelia: <template id="story-kometa"> how we met · habit / treat · the moment I remember · what she taught me </template> -->
 
-      <!-- Stable -->
       <div class="block" id="nsk-stable">
         <h3 class="block-title"><span>1.2</span>The stable</h3>
-        <p class="block-note">Not every horse here was mine, but every one of them taught me something.</p>
-        <div class="strip">
-          <figure class="ph zoom" style="--r:-1.5deg"><img src="assets/img/nsk-12.jpg" alt="A dark horse at the stable at sunset" width="900" height="1600" loading="lazy" /><figcaption>evening at the stable</figcaption></figure>
-          <figure class="ph zoom" style="--r:1deg"><img src="assets/img/nsk-13.jpg" alt="A small skewbald pony behind a fence" width="600" height="800" loading="lazy" /><figcaption>the smallest one</figcaption></figure>
-          <figure class="ph zoom" style="--r:-.5deg"><img src="assets/img/nsk-07.jpg" alt="A bay horse in the stable aisle" width="1200" height="1600" loading="lazy" /><figcaption>the aisle I knew by heart</figcaption></figure>
+        <div class="gallery">
+          <figure class="ph print zoom g-tall" style="--r:-1.5deg"><img src="assets/img/nsk-12.webp" alt="A dark horse at the stable at sunset" width="900" height="1600" loading="lazy" decoding="async" /><figcaption>Novosibirsk · the stable at sunset</figcaption></figure>
+          <figure class="ph print zoom" style="--r:1deg"><img src="assets/img/nsk-07.webp" alt="A bay horse in boots in the stable aisle" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Novosibirsk · stable aisle, boots on</figcaption></figure>
+          <figure class="ph print zoom" style="--r:-1deg"><img src="assets/img/nsk-13.webp" alt="A small skewbald pony behind a blue fence" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Novosibirsk · the stable pony</figcaption></figure>
+          <figure class="ph print zoom g-wide" style="--r:1.5deg"><img src="assets/img/nsk-08.webp" alt="Ivelia in riding clothes at the stables at sunset" width="739" height="1600" loading="lazy" decoding="async" style="object-position:50% 45%" /><figcaption>Novosibirsk · at the stables, sunset</figcaption></figure>
         </div>
       </div>
 
-      <!-- Lake -->
-      <div class="block place" id="nsk-lake">
-        <h3 class="block-title"><span>1.3</span>Favourite place — the lake</h3>
-        <div class="place-grid">
-          <figure class="ph print zoom place-a" style="--r:2deg"><img src="assets/img/nsk-02.jpg" alt="On the bus on the way to the lake" width="1200" height="1600" loading="lazy" /><figcaption>the bus out of town</figcaption></figure>
-          <figure class="ph zoom place-b"><img src="assets/img/nsk-06.jpg" alt="The lake I loved in Novosibirsk" width="1200" height="1600" loading="lazy" /><figcaption>the water itself</figcaption></figure>
-          <p class="place-text">We went there just to be near it. The ride out of town was part of the plan — the bus, the heat, the clock above the driver. Then grey water, wet grass and nobody in a hurry.</p>
+      <div class="block" id="nsk-lake">
+        <h3 class="block-title"><span>1.3</span>Favourite place — the lake <svg class="doodle" aria-hidden="true"><use href="#i-bus" /></svg></h3>
+        <div class="place">
+          <figure class="ph print zoom" style="--r:2deg"><img src="assets/img/nsk-02.webp" alt="View from a bus seat on the way out of town" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Novosibirsk · the bus to the lake</figcaption></figure>
+          <figure class="ph print zoom" style="--r:-1.5deg"><img src="assets/img/nsk-06.webp" alt="A wide lake under a grey sky with green banks" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Novosibirsk · the lake</figcaption></figure>
+          <p class="place-text">We went there just to be near it.</p>
         </div>
       </div>
 
-      <!-- Friends -->
       <div class="block" id="nsk-friends">
         <h3 class="block-title"><span>1.4</span>Friends</h3>
-        <div class="scatter">
-          <figure class="ph print zoom" style="--r:-3deg"><img src="assets/img/nsk-04.jpg" alt="Friends in Novosibirsk" width="1600" height="1200" loading="lazy" /><figcaption>the usual chaos</figcaption></figure>
-          <figure class="ph print zoom" style="--r:2deg"><img src="assets/img/nsk-10.jpg" alt="School friends in costumes" width="1200" height="1600" loading="lazy" /><figcaption>costume day at school</figcaption></figure>
-          <figure class="ph print zoom" style="--r:-1deg"><img src="assets/img/nsk-09.jpg" alt="Friends posing by a window" width="1200" height="1600" loading="lazy" /><figcaption>after lessons</figcaption></figure>
-          <figure class="ph print zoom" style="--r:3deg"><img src="assets/img/nsk-03.jpg" alt="Me with a labrador licking my face" width="1600" height="1200" loading="lazy" /><figcaption>a friend who licks</figcaption></figure>
-          <figure class="ph print zoom" style="--r:-2deg"><img src="assets/img/nsk-14.jpg" alt="A summer evening with family by the water" width="800" height="600" loading="lazy" /><figcaption>summer evening</figcaption></figure>
+        <div class="gallery">
+          <figure class="ph print zoom g-wide" style="--r:-2deg"><img src="assets/img/nsk-04.webp" alt="Ivelia with friends on a sofa" width="1600" height="1200" loading="lazy" decoding="async" /><figcaption>Novosibirsk · with friends</figcaption></figure>
+          <figure class="ph print zoom" style="--r:2deg"><img src="assets/img/nsk-10.webp" alt="Three school friends in white shirts and red ties with scarves on their heads" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Novosibirsk · school friends</figcaption></figure>
+          <figure class="ph print zoom" style="--r:-1deg"><img src="assets/img/nsk-09.webp" alt="Friends in school uniform posing by a window" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Novosibirsk · after lessons</figcaption></figure>
+          <figure class="ph print zoom" style="--r:1.5deg"><img src="assets/img/nsk-03.webp" alt="A labrador licking Ivelia's face" width="1600" height="1200" loading="lazy" decoding="async" /><figcaption>Novosibirsk · with a labrador</figcaption></figure>
+          <figure class="ph print zoom g-wide" style="--r:-1deg"><img src="assets/img/nsk-14.webp" alt="Ivelia with family at a table by the water" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Novosibirsk · a summer evening</figcaption></figure>
         </div>
       </div>
+
+      <blockquote class="gave">
+        <p class="gave-label">What this city gave me</p>
+        <p class="gave-text">Adapt. Work with the horse in front of you, not the one you imagined.</p>
+      </blockquote>
     </section>
 
-    <!-- =====================================================
-         CHAPTER II — YEKATERINBURG
-         ===================================================== -->
+    <!-- ===================== STOP II ===================== -->
+    <div class="junction" data-for="ekb">
+      <a class="stamp stamp--big" href="#ekb" data-go="ekb" style="--r:3deg">
+        <svg class="ico"><use href="#i-horse" /></svg>
+        <span class="stamp-n">II</span><span class="stamp-city">Yekaterinburg</span><span class="stamp-km">km 1&nbsp;814</span>
+      </a>
+    </div>
+
     <section class="chapter" id="ekb" data-city="ekb" aria-labelledby="ekb-title">
       <header class="ch-head">
-        <p class="ch-meta"><span>Chapter II</span><span>km&nbsp;1&nbsp;814</span><span>where horses became home</span></p>
-        <h2 class="ch-title" id="ekb-title">Yekaterin&shy;burg</h2>
-        <p class="ch-intro">A riding school took me in for free — and I stayed. I was there constantly: before school, after school, whenever I could. This is the city of the horse I loved most.</p>
+        <p class="ch-meta">Chapter II · km 1&nbsp;814 · where horses became home</p>
+        <h2 class="ch-title" id="ekb-title">Yekaterinburg</h2>
+        <p class="ch-intro">A riding school took me in for free — and I was there constantly. This is the city of the horse I loved most, and of my first books.</p>
         <nav class="ch-chips" aria-label="In this chapter">
-          <a href="#ekb-filya">Filya</a>
-          <a href="#ekb-peas">Green Peas</a>
-          <a href="#ekb-stable">The stable</a>
-          <a href="#ekb-city">The city</a>
-          <a href="#ekb-friends">Friends</a>
+          <a href="#ekb-filya">Filya</a><a href="#ekb-peas">Green Peas</a><a href="#ekb-stable">The stable</a><a href="#ekb-city">The city</a><a href="#ekb-friends">Friends</a>
         </nav>
       </header>
 
-      <!-- Filya -->
       <article class="horse" id="ekb-filya">
         <div class="horse-media">
-          <figure class="ph print zoom horse-main" style="--r:2deg" data-tape="1"><img src="assets/img/ekb-08.jpg" alt="Me in competition clothes with Filya in the stable" width="600" height="800" loading="lazy" /><figcaption>Filya &amp; me, start day</figcaption></figure>
-          <figure class="ph print zoom horse-side" style="--r:-3deg"><img src="assets/img/ekb-09.jpg" alt="Me next to Filya outdoors" width="1280" height="960" loading="lazy" /><figcaption>before the ride</figcaption></figure>
-          <figure class="ph print zoom horse-third" style="--r:4deg"><img src="assets/img/ekb-07.jpg" alt="Filya standing in the stable aisle" width="600" height="800" loading="lazy" /><figcaption>waiting for me</figcaption></figure>
+          <figure class="ph print zoom horse-main" style="--r:2deg"><img src="assets/img/ekb-08.webp" alt="Ivelia in competition clothes leading Filya in the stable" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · Filya and me before a start</figcaption></figure>
+          <figure class="ph print zoom horse-side" style="--r:-3deg"><img src="assets/img/ekb-09.webp" alt="Ivelia in a helmet next to a dark horse outdoors" width="1280" height="960" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · with Filya</figcaption></figure>
+          <figure class="ph print zoom horse-third" style="--r:4deg"><img src="assets/img/ekb-07.webp" alt="Filya standing in the stable aisle" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · Filya</figcaption></figure>
         </div>
         <div class="horse-text">
-          <p class="horse-tag">Horse no. 2 · Yekaterinburg</p>
+          <p class="horse-tag"><svg class="ico"><use href="#i-shoe" /></svg> Horse no. 2 · Yekaterinburg</p>
           <h3 class="horse-name">Filya <em>Farlep</em></h3>
           <p class="horse-lead">The horse I came back to every single day.</p>
           <dl class="horse-facts">
-            <div><dt>Character</dt><dd>Gave you everything. Did whatever you asked of him, and a little more.</dd></div>
+            <div><dt>Character</dt><dd>Gave you everything. Did whatever you asked of him.</dd></div>
             <div><dt>Together</dt><dd>Almost every start I won in this city, I won on him.</dd></div>
-            <div><dt>He taught me</dt><dd>What it means to love a horse so much that you simply want to be there daily.</dd></div>
+            <div><dt>He taught me</dt><dd>What it means to love a horse so much that you want to be there daily.</dd></div>
+            <!-- FILL from Ivelia: <div><dt>Starts</dt><dd>YEAR — competition — result</dd></div> -->
           </dl>
-          <details class="story">
-            <summary>Read his whole story</summary>
-            <p>With Filya, showing up stopped being a duty. I came to the stable because he was there — to groom him, to ride, or just to stand next to him for a while. Most of what I know about trust, I learned in his stall.</p>
-            <p class="todo">Add your own words: how you met, his favourite treat, the start you remember best.</p>
-          </details>
+          <button class="story-btn" type="button" data-story="story-filya" hidden>Read his whole story</button>
         </div>
       </article>
 
-      <!-- Green Peas -->
       <article class="horse horse--flip" id="ekb-peas">
         <div class="horse-media">
-          <figure class="ph print zoom horse-main" style="--r:-2deg" data-tape="1"><img src="assets/img/ekb-10.jpg" alt="Green Peas, a very tall horse" width="600" height="800" loading="lazy" /><figcaption>Green Peas</figcaption></figure>
-          <figure class="ph print zoom horse-side" style="--r:3deg"><img src="assets/img/ekb-12.jpg" alt="A tall bay horse in a red halter in the field" width="600" height="800" loading="lazy" /><figcaption>out in the field</figcaption></figure>
-          <figure class="ph print zoom horse-third" style="--r:-4deg"><img src="assets/img/ekb-11.jpg" alt="A tall bay horse by a brick wall" width="450" height="800" loading="lazy" /><figcaption>all legs</figcaption></figure>
+          <figure class="ph print zoom horse-main" style="--r:-2deg"><img src="assets/img/ekb-10.webp" alt="Green Peas, a tall dark bay horse" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · Green Peas</figcaption></figure>
+          <figure class="ph print zoom horse-side" style="--r:3deg"><img src="assets/img/ekb-12.webp" alt="A tall bay horse in a red halter in a field" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · in the field</figcaption></figure>
+          <figure class="ph print zoom horse-third" style="--r:-4deg"><img src="assets/img/ekb-11.webp" alt="A tall bay horse by a brick wall" width="450" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · by the stable</figcaption></figure>
         </div>
         <div class="horse-text">
-          <p class="horse-tag">Horse no. 3 · Yekaterinburg</p>
+          <p class="horse-tag"><svg class="ico"><use href="#i-shoe" /></svg> Horse no. 3 · Yekaterinburg</p>
           <h3 class="horse-name">Green <em>Peas</em></h3>
           <p class="horse-lead">Very tall, and very much himself.</p>
           <dl class="horse-facts">
-            <div><dt>Character</dt><dd>Huge movement, a temper of his own, and a colour I had never seen on a horse before.</dd></div>
+            <div><dt>Character</dt><dd>Huge movement, a character of his own, and a colour I had never seen on a horse before.</dd></div>
             <div><dt>Together</dt><dd>The first horse I knew with such an unusual history.</dd></div>
             <div><dt>He taught me</dt><dd>To notice the unusual — and to remember a horse by his story, not only by results.</dd></div>
           </dl>
-          <details class="story">
-            <summary>Read his whole story</summary>
-            <p>Riding Green Peas felt like riding a big wave: every stride took more space than I expected. He did not care about being easy. He cared about being understood.</p>
-            <p class="todo">Add your own words: where his name came from, what his history was, one moment with him.</p>
-          </details>
+          <button class="story-btn" type="button" data-story="story-peas" hidden>Read his whole story</button>
         </div>
       </article>
 
-      <!-- Stable -->
       <div class="block" id="ekb-stable">
         <h3 class="block-title"><span>2.1</span>The stable</h3>
-        <p class="block-note">The school that took me in for free. I spent more hours here than anywhere else in the city.</p>
-        <div class="strip strip--two">
-          <figure class="ph zoom" style="--r:-1deg"><img src="assets/img/ekb-13.jpg" alt="Training in the indoor arena" width="600" height="800" loading="lazy" /><figcaption>the indoor arena</figcaption></figure>
-          <figure class="ph zoom" style="--r:1.5deg"><img src="assets/img/ekb-14.jpg" alt="A grey horse looking out of its stall" width="600" height="800" loading="lazy" /><figcaption>a grey neighbour</figcaption></figure>
+        <div class="gallery gallery--two">
+          <figure class="ph print zoom" style="--r:-1deg"><img src="assets/img/ekb-13.webp" alt="A rider on a bay horse in an indoor arena" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · the indoor arena</figcaption></figure>
+          <figure class="ph print zoom" style="--r:1.5deg"><img src="assets/img/ekb-14.webp" alt="A grey horse looking out of its stall" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · a grey horse at the stable</figcaption></figure>
         </div>
       </div>
 
-      <!-- City -->
-      <div class="block place" id="ekb-city">
+      <div class="block" id="ekb-city">
         <h3 class="block-title"><span>2.2</span>Favourite places</h3>
-        <div class="place-grid place-grid--four">
-          <figure class="ph zoom"><img src="assets/img/ekb-01.jpg" alt="The tower of the city administration building in Yekaterinburg" width="1200" height="1600" loading="lazy" /><figcaption>the tower I walked past</figcaption></figure>
-          <figure class="ph zoom"><img src="assets/img/ekb-03.jpg" alt="An evening alley lit by street lamps" width="600" height="800" loading="lazy" /><figcaption>the walk home</figcaption></figure>
-          <figure class="ph zoom"><img src="assets/img/ekb-04.jpg" alt="Two cups of coffee held by two friends" width="600" height="800" loading="lazy" /><figcaption>two coffees, one friend</figcaption></figure>
-          <figure class="ph zoom"><img src="assets/img/ekb-02.jpg" alt="Autumn trees seen through a window with a curtain" width="600" height="800" loading="lazy" /><figcaption>autumn from my window</figcaption></figure>
+        <div class="gallery gallery--four">
+          <figure class="ph print zoom" style="--r:-1deg"><img src="assets/img/ekb-01.webp" alt="Yekaterinburg City Hall with its spire" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · City Hall</figcaption></figure>
+          <figure class="ph print zoom" style="--r:1.5deg"><img src="assets/img/ekb-03.webp" alt="An alley at night lit by orange street lamps" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · an evening walk</figcaption></figure>
+          <figure class="ph print zoom" style="--r:-1.5deg"><img src="assets/img/ekb-04.webp" alt="Two hands holding blue coffee cups" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · coffee with a friend</figcaption></figure>
+          <figure class="ph print zoom" style="--r:1deg"><img src="assets/img/ekb-02.webp" alt="Autumn trees seen through a window with a curtain" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · autumn through the window</figcaption></figure>
         </div>
-        <p class="place-text">The city, for me, was a route: stable, school, the long walk home under orange lamps, and coffee with friends on the way.</p>
       </div>
 
-      <!-- Friends -->
       <div class="block" id="ekb-friends">
-        <h3 class="block-title"><span>2.3</span>Friends</h3>
-        <div class="scatter scatter--two">
-          <figure class="ph print zoom" style="--r:-2deg"><img src="assets/img/ekb-05.jpg" alt="Me and friends in winter hats under festive lights" width="1280" height="959" loading="lazy" /><figcaption>winter lights, all of us</figcaption></figure>
-          <figure class="ph print zoom" style="--r:3deg"><img src="assets/img/ekb-06.jpg" alt="Three friends dressed up, taking a mirror photo" width="600" height="800" loading="lazy" /><figcaption>dressed up for once</figcaption></figure>
+        <h3 class="block-title"><span>2.3</span>Friends &amp; first books</h3>
+        <div class="gallery">
+          <figure class="ph print zoom g-wide" style="--r:-2deg"><img src="assets/img/ekb-05.webp" alt="Ivelia and friends in winter hats under festive lights" width="1280" height="959" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · friends, winter lights</figcaption></figure>
+          <figure class="ph print zoom" style="--r:2deg"><img src="assets/img/ekb-06.webp" alt="Three friends dressed up, taking a mirror photo" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · friends, dressed up</figcaption></figure>
+          <figure class="ph print zoom" style="--r:-1deg"><img src="assets/img/ekb-15.webp" alt="Holding Keeping 13 by Chloe Walsh" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · my first books</figcaption></figure>
         </div>
-        <aside class="aside-note">
-          <figure class="ph zoom"><img src="assets/img/ekb-16.jpg" alt="The book Binding 13 by Chloe Walsh" width="600" height="800" loading="lazy" /></figure>
-          <p><span class="hand">also here:</span> the first books I chose myself. They are on my shelf in <a href="#msk-books">Chapter III</a>.</p>
-        </aside>
       </div>
+
+      <blockquote class="gave">
+        <p class="gave-label">What this city gave me</p>
+        <p class="gave-text">Show up. Love is something you do every day.</p>
+      </blockquote>
     </section>
 
-    <!-- =====================================================
-         CHAPTER III — MOSCOW
-         ===================================================== -->
+    <!-- ===================== STOP III ===================== -->
+    <div class="junction" data-for="msk">
+      <a class="stamp stamp--big" href="#msk" data-go="msk" style="--r:-2deg">
+        <svg class="ico"><use href="#i-book" /></svg>
+        <span class="stamp-n">III</span><span class="stamp-city">Moscow</span><span class="stamp-km">km 0</span>
+      </a>
+    </div>
+
     <section class="chapter" id="msk" data-city="msk" aria-labelledby="msk-title">
       <header class="ch-head">
-        <p class="ch-meta"><span>Chapter III</span><span>km 0</span><span>where I started writing</span></p>
+        <p class="ch-meta">Chapter III · km 0 · where I started writing</p>
         <h2 class="ch-title" id="msk-title">Moscow</h2>
-        <p class="ch-intro">No horses here. A new school — my dad saw me off on the first of September — and a quiet decision to keep going in a different way: through books, and through writing about them.</p>
+        <p class="ch-intro">No horses here. A new school, my dad seeing me off on the first of September, and a decision to keep going in a different way: through books, and through writing about them.</p>
         <nav class="ch-chips" aria-label="In this chapter">
-          <a href="#msk-blog">The blog</a>
-          <a href="#msk-books">Books &amp; reviews</a>
-          <a href="#msk-city">The city</a>
-          <a href="#msk-friends">Friends</a>
+          <a href="#msk-blog">The blog</a><a href="#msk-books">Books &amp; reviews</a><a href="#msk-research">Research &amp; projects</a><a href="#msk-city">The city</a><a href="#msk-people">People</a>
         </nav>
       </header>
 
-      <!-- Blog -->
-      <div class="block blog" id="msk-blog">
+      <div class="block" id="msk-blog">
         <h3 class="block-title"><span>3.1</span>My blog</h3>
-        <div class="blog-grid">
-          <figure class="ph print zoom blog-cover" style="--r:-2deg" data-tape="1"><img src="assets/img/msk-03.jpg" alt="One of my first collages for the blog: book covers cut into hearts" width="450" height="800" loading="lazy" /><figcaption>one of the first collages</figcaption></figure>
+        <div class="blog">
+          <figure class="ph print zoom blog-cover" style="--r:-2deg"><img src="assets/img/msk-03.webp" alt="A blog collage: book covers cut into hearts on a pink background" width="450" height="800" loading="lazy" decoding="async" /><figcaption>Moscow · one of my first collages</figcaption></figure>
           <div class="blog-text">
             <p class="blog-big">It started with pictures, not words.</p>
-            <p>Before I could explain what the blog was, I made collages — books grouped by mood, covers cut into hearts. Then came the reviews, and reading stopped ending on the last page.</p>
-            <p>Now the blog is simply where I think out loud: about books, about what they changed, and about what I disagree with.</p>
-            <a class="btn" href="https://t.me/boookstrreee" target="_blank" rel="noopener">Open the blog <span aria-hidden="true">↗</span></a>
-            <ul class="posts">
-              <li><span class="post-date">post</span><span class="post-title">Collage: books by mood</span><span class="todo">add link</span></li>
-              <li><span class="post-date">review</span><span class="post-title">«Decembrists»</span><a href="#book-decembrists" class="post-link">read below</a></li>
-              <li><span class="post-date">post</span><span class="post-title">Your next post title</span><span class="todo">add link</span></li>
-            </ul>
+            <p>Before I could explain what the blog was, I made collages for it — books grouped by mood, covers cut into hearts. Then came the reviews, and reading stopped ending on the last page.</p>
+            <p>Now the blog is where I think out loud about books.</p>
+            <a class="btn" href="https://t.me/boookstrreee" target="_blank" rel="noopener">Open the blog on Telegram <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
 
-      <!-- Books -->
       <div class="block" id="msk-books">
-        <h3 class="block-title"><span>3.2</span>All my books &amp; reviews</h3>
-        <div class="shelf-intro">
-          <figure class="ph zoom shelf-photo"><img src="assets/img/msk-14.jpg" alt="My bookshelf at home" width="1600" height="1200" loading="lazy" /><figcaption>the visible part of my reading</figcaption></figure>
-          <p>I read far more on a screen than on paper — the shelf is only what you can see. Tap a book to read what I wrote about it.</p>
+        <h3 class="block-title"><span>3.2</span>Books &amp; reviews <svg class="doodle" aria-hidden="true"><use href="#i-mark" /></svg></h3>
+        <div class="shelf">
+          <figure class="ph print zoom shelf-photo" style="--r:-1deg"><img src="assets/img/msk-14.webp" alt="Ivelia's bookshelf at home" width="1600" height="1200" loading="lazy" decoding="async" /><figcaption>Moscow · my shelf</figcaption></figure>
+          <p>I read far more on a screen than on paper — the shelf is only the visible part.</p>
         </div>
-
         <div class="books">
-          <article class="book book--reviewed" id="book-decembrists">
-            <button class="book-open" type="button" aria-haspopup="dialog">
-              <span class="book-cover"><img src="assets/img/msk-12.jpg" alt="" width="1200" height="1600" loading="lazy" /></span>
-              <span class="book-flag">review</span>
-              <span class="book-title">Decembrists</span>
-              <span class="book-author">illustrated history</span>
-              <span class="book-cta">Read my review</span>
-            </button>
-            <div class="review" hidden>
-                            <p class="todo">Paste the full review here.</p>
-              <figure class="ph"><img src="assets/img/msk-13.jpg" alt="A page from Decembrists with a pink bookmark" width="1200" height="1600" loading="lazy" /></figure>
-            </div>
+          <article class="book" id="book-decembrists">
+            <figure class="book-cover zoom"><img src="assets/img/msk-12.webp" alt="The book Decembrists" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Moscow · Decembrists</figcaption></figure>
+            <span class="book-flag">I reviewed it</span>
+            <h4 class="book-title">Decembrists</h4>
+            <p class="book-author">illustrated history</p>
+            <!-- FILL: when the review text arrives, put it in <template class="review"> and the "Read my review" button appears -->
           </article>
-
           <article class="book">
-            <button class="book-open" type="button" aria-haspopup="dialog">
-              <span class="book-cover"><img src="assets/img/msk-02.jpg" alt="" width="600" height="800" loading="lazy" /></span>
-              <span class="book-title">#LoveHate</span>
-              <span class="book-author">Anna Jane</span>
-              <span class="book-cta">Read my review</span>
-            </button>
-            <div class="review" hidden>
-              <p class="todo">Paste the review here.</p>
-              <figure class="ph"><img src="assets/img/msk-01.jpg" alt="The open first page of #LoveHate" width="600" height="800" loading="lazy" /></figure>
-            </div>
+            <figure class="book-cover zoom"><img src="assets/img/msk-02.webp" alt="The book #LoveHate by Anna Jane" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Moscow · #LoveHate</figcaption></figure>
+            <h4 class="book-title">#LoveHate</h4>
+            <p class="book-author">Anna Jane</p>
           </article>
-
           <article class="book">
-            <button class="book-open" type="button" aria-haspopup="dialog">
-              <span class="book-cover"><img src="assets/img/msk-09.jpg" alt="" width="1200" height="1600" loading="lazy" /></span>
-              <span class="book-title">Caught Up</span>
-              <span class="book-author">Liz Tomforde</span>
-              <span class="book-cta">Read my review</span>
-            </button>
-            <div class="review" hidden>
-              <p class="todo">Paste the review here.</p>
-            </div>
+            <figure class="book-cover zoom"><img src="assets/img/msk-09.webp" alt="The book Caught Up by Liz Tomforde" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Moscow · Caught Up</figcaption></figure>
+            <h4 class="book-title">Caught Up</h4>
+            <p class="book-author">Liz Tomforde</p>
           </article>
-
           <article class="book">
-            <button class="book-open" type="button" aria-haspopup="dialog">
-              <span class="book-cover"><img src="assets/img/msk-10.jpg" alt="" width="1200" height="1600" loading="lazy" /></span>
-              <span class="book-title">All Rhodes Lead Here</span>
-              <span class="book-author">Mariana Zapata</span>
-              <span class="book-cta">Read my review</span>
-            </button>
-            <div class="review" hidden>
-              <p class="todo">Paste the review here.</p>
-            </div>
+            <figure class="book-cover zoom"><img src="assets/img/msk-10.webp" alt="All Rhodes Lead Here by Mariana Zapata, next to another novel" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Moscow · All Rhodes Lead Here</figcaption></figure>
+            <h4 class="book-title">All Rhodes Lead Here</h4>
+            <p class="book-author">Mariana Zapata</p>
           </article>
-
           <article class="book">
-            <button class="book-open" type="button" aria-haspopup="dialog">
-              <span class="book-cover"><img src="assets/img/ekb-15.jpg" alt="" width="600" height="800" loading="lazy" /></span>
-              <span class="book-flag book-flag--soft">first loved</span>
-              <span class="book-title">Binding 13 · Keeping 13</span>
-              <span class="book-author">Chloe Walsh</span>
-              <span class="book-cta">Read my review</span>
-            </button>
-            <div class="review" hidden>
-              <p class="review-lead">The first books I chose myself — back in Yekaterinburg.</p>
-              <p class="todo">Paste the review here.</p>
-              <figure class="ph"><img src="assets/img/ekb-16.jpg" alt="Binding 13 lying on a table" width="600" height="800" loading="lazy" /></figure>
-            </div>
-          </article>
-
-          <article class="book book--more">
-            <div class="book-ghost" aria-hidden="true"><span></span><span></span><span></span></div>
-            <p class="hand">more books on the way</p>
+            <figure class="book-cover zoom"><img src="assets/img/ekb-16.webp" alt="Binding 13 by Chloe Walsh" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Yekaterinburg · Binding 13</figcaption></figure>
+            <span class="book-flag book-flag--soft">first loved</span>
+            <h4 class="book-title">Binding 13 · Keeping 13</h4>
+            <p class="book-author">Chloe Walsh</p>
           </article>
         </div>
-
-        <div class="strip strip--two reading-moments">
-          <figure class="ph zoom" style="--r:-1deg"><img src="assets/img/msk-08.jpg" alt="Reading an open book" width="1200" height="1600" loading="lazy" /><figcaption>somewhere in the middle</figcaption></figure>
-          <figure class="ph zoom" style="--r:1.5deg"><img src="assets/img/msk-11.jpg" alt="A postcard and a bookmark from a book" width="600" height="800" loading="lazy" /><figcaption>the things that fall out of books</figcaption></figure>
+        <div class="gallery gallery--three reading">
+          <figure class="ph print zoom" style="--r:-1deg"><img src="assets/img/msk-13.webp" alt="A page of Decembrists with a pink bookmark" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Moscow · reading Decembrists</figcaption></figure>
+          <figure class="ph print zoom" style="--r:1.5deg"><img src="assets/img/msk-08.webp" alt="An open novel on a white blanket" width="1200" height="1600" loading="lazy" decoding="async" /><figcaption>Moscow · somewhere in the middle</figcaption></figure>
+          <figure class="ph print zoom" style="--r:-1.5deg"><img src="assets/img/msk-01.webp" alt="The open first pages of #LoveHate" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Moscow · first pages of #LoveHate</figcaption></figure>
+          <figure class="ph print zoom" style="--r:1deg"><img src="assets/img/msk-11.webp" alt="A postcard and a bookmark that came with a book" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Moscow · a postcard from a book</figcaption></figure>
         </div>
       </div>
 
-      <!-- City -->
-      <div class="block place" id="msk-city">
-        <h3 class="block-title"><span>3.3</span>Favourite places</h3>
-        <div class="place-grid">
-          <figure class="ph zoom place-b"><img src="assets/img/msk-06.jpg" alt="A rainy pedestrian street in central Moscow" width="600" height="800" loading="lazy" /><figcaption>rain on a street I love</figcaption></figure>
-          <figure class="ph print zoom place-a" style="--r:-2deg"><img src="assets/img/msk-07.jpg" alt="The glass door of a café on a corner" width="600" height="800" loading="lazy" /><figcaption>the café on the corner</figcaption></figure>
-          <p class="place-text">Moscow became mine slowly — one street, one café, one rainy walk at a time.</p>
+      <div class="block" id="msk-research">
+        <h3 class="block-title"><span>3.3</span>Research &amp; projects</h3>
+        <div class="projects">
+          <article class="project">
+            <p class="project-kind">Research</p>
+            <h4>How book communities work</h4>
+            <dl class="ticket-facts">
+              <div><dt>Method</dt><dd>A survey of 200 people and 5 in-depth interviews</dd></div>
+              <!-- FILL: <div><dt>My role</dt><dd>…</dd></div> <div><dt>Result</dt><dd>…</dd></div> -->
+            </dl>
+            <!-- FILL: <a class="project-link" href="PREPRINT_URL" target="_blank" rel="noopener">Read the preprint ↗</a> -->
+          </article>
+          <article class="project">
+            <p class="project-kind">Final project</p>
+            <h4>SMM strategy &amp; analytics for a book blog</h4>
+            <dl class="ticket-facts">
+              <div><dt>Subject</dt><dd>My book blog on Telegram</dd></div>
+              <!-- FILL: <div><dt>My role</dt><dd>…</dd></div> <div><dt>Result</dt><dd>…</dd></div> -->
+            </dl>
+            <a class="project-link" href="https://t.me/boookstrreee" target="_blank" rel="noopener">See the blog ↗</a>
+          </article>
         </div>
       </div>
 
-      <!-- Friends & people -->
-      <div class="block" id="msk-friends">
-        <h3 class="block-title"><span>3.4</span>Friends &amp; people</h3>
-        <div class="scatter">
-          <figure class="ph print zoom" style="--r:-2deg"><img src="assets/img/msk-05.jpg" alt="Me with my dad" width="599" height="800" loading="lazy" /><figcaption>with my dad</figcaption></figure>
-          <figure class="ph print zoom" style="--r:2deg"><img src="assets/img/msk-04.jpg" alt="Mirror selfie before the first day at my new school" width="600" height="800" loading="lazy" /><figcaption>1 September, new school</figcaption></figure>
-          <figure class="ph print zoom" style="--r:-1deg"><img src="assets/img/hero-me.jpg" alt="Portrait of me in Moscow" width="1066" height="1600" loading="lazy" /><figcaption>me, in Moscow</figcaption></figure>
+      <div class="block" id="msk-city">
+        <h3 class="block-title"><span>3.4</span>Favourite places</h3>
+        <div class="place">
+          <figure class="ph print zoom" style="--r:-2deg"><img src="assets/img/msk-06.webp" alt="A rainy pedestrian street in central Moscow" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Moscow · a street in the rain</figcaption></figure>
+          <figure class="ph print zoom" style="--r:2deg"><img src="assets/img/msk-07.webp" alt="The glass door of a café on a corner" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Moscow · a café on the corner</figcaption></figure>
+          <p class="place-text">The corners of Moscow that slowly became mine.</p>
         </div>
-        <p class="todo todo--block">Photos with Moscow friends are coming — add them here.</p>
       </div>
+
+      <div class="block" id="msk-people">
+        <h3 class="block-title"><span>3.5</span>People</h3>
+        <div class="gallery gallery--two">
+          <figure class="ph print zoom" style="--r:-2deg"><img src="assets/img/msk-05.webp" alt="Ivelia with her dad" width="599" height="800" loading="lazy" decoding="async" /><figcaption>Moscow · with my dad</figcaption></figure>
+          <figure class="ph print zoom" style="--r:2deg"><img src="assets/img/msk-04.webp" alt="Mirror selfie in a white shirt and black skirt" width="600" height="800" loading="lazy" decoding="async" /><figcaption>Moscow · ready for the new school</figcaption></figure>
+        </div>
+      </div>
+
+      <blockquote class="gave">
+        <p class="gave-label">What this city gave me</p>
+        <p class="gave-text">You can begin again in a smaller way and still carry everything with you.</p>
+      </blockquote>
     </section>
 
-    <!-- ============ CONTACTS ============ -->
+    <!-- ===================== NEXT STOP ===================== -->
+    <div class="junction junction--end" id="next" data-for="end">
+      <div class="signpost">
+        <svg class="ico ico--sign" aria-hidden="true"><use href="#i-sign" /></svg>
+        <p class="next-label">next stop</p>
+        <p class="next-name">university</p>
+      </div>
+    </div>
+
     <section class="contacts" id="contacts" aria-labelledby="contacts-title">
-      <p class="eyebrow">End of the line — for now</p>
       <h2 id="contacts-title">Find me</h2>
       <ul class="socials">
         <li><a href="https://t.me/boookstrreee" target="_blank" rel="noopener"><span class="s-name">Book blog</span><span class="s-handle">Telegram · @boookstrreee</span></a></li>
         <li><a href="https://t.me/sisneisoe" target="_blank" rel="noopener"><span class="s-name">Telegram</span><span class="s-handle">@sisneisoe</span></a></li>
-        <li><a href="https://t.me/+AgDTCdbTQxE0ZDg6" target="_blank" rel="noopener"><span class="s-name">Telegram</span><span class="s-handle">private channel</span></a></li>
         <li><a href="https://www.tiktok.com/@verzpterrr" target="_blank" rel="noopener"><span class="s-name">TikTok</span><span class="s-handle">@verzpterrr</span></a></li>
       </ul>
-      <p class="hand contacts-hand">thank you for reading all three chapters</p>
     </section>
   </main>
 
   <footer class="foot">
-    <span>Ivelia · Novosibirsk — Yekaterinburg — Moscow</span>
-    <a href="#cover">Back to the start ↑</a>
+    <span>Westbound · Ivelia · Novosibirsk — Yekaterinburg — Moscow</span>
+    <a href="#top">Back to the start ↑</a>
   </footer>
 
-  <!-- Photo viewer -->
   <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
-    <button class="lb-btn lb-close" id="lbClose" aria-label="Close">×</button>
-    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">←</button>
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close">×</button>
+    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous photo">←</button>
     <figure class="lb-fig"><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
-    <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo">→</button>
+    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next photo">→</button>
   </div>
 
-  <!-- Review reader -->
   <dialog class="reader" id="reader" aria-labelledby="readerTitle">
-    <button class="lb-btn reader-close" id="readerClose" aria-label="Close review">×</button>
-    <p class="reader-kicker">My review</p>
+    <button class="lb-btn reader-close" id="readerClose" type="button" aria-label="Close">×</button>
     <h3 id="readerTitle"></h3>
-    <p class="reader-author" id="readerAuthor"></p>
     <div class="reader-body" id="readerBody"></div>
   </dialog>
 
