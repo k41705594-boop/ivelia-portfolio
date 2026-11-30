@@ -468,3 +468,7 @@ main > section, main > .junction { position: relative; z-index: 1; max-width: va
   .rv { opacity: 1; translate: none; transition: none; }
   .l-train { display: none; }
 }
+
+/* photo credit for a licensed image */
+.credit { display: block; margin-top: 2px; font: 500 10.5px/1.3 var(--sans); color: var(--ink-2); letter-spacing: .02em; }
+.credit a { color: inherit; }
